@@ -2,7 +2,7 @@
 
 Panel web para configurar y administrar servidores de Discord.
 
-[Panel web](https://crpds.em4nu3l69dll.dev) · [Emanuel Duarte](https://github.com/em4nu3i69dll) · [Portafolio](https://em4nu3l69dll.dev)
+[Panel web](https://crpds.em4nu3l69dll.dev) · [Emanuel Nazareno Duarte (EM4NU3L69dll)](https://github.com/em4nu3i69dll) · [Portafolio](https://em4nu3l69dll.dev)
 
 ![Estadísticas del servidor](imagenes/03-estadisticas.png)
 
@@ -91,3 +91,6 @@ Node.js · Express · Discord.js · SQLite · EJS · Discord OAuth2 · Cloudflar
 
 ![Comandos personalizados](imagenes/15-comandos.png)
 
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
